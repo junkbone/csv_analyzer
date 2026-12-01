@@ -1,0 +1,25 @@
+# Виртуальное окружение
+.venv/
+venv/
+env/
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Кэш тестов
+.pytest_cache/
+
+# Настройки редактора
+.vscode/
+
+# Результаты работы программы
+results/
+
+# Системный мусор
+.DS_Store
+Thumbs.db
+
+# Модели
+models/*.pkl
