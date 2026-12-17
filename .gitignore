@@ -23,3 +23,8 @@ Thumbs.db
 
 # Модели
 models/*.pkl
+
+#PyInstaller
+build/
+dist/
+*.spec
